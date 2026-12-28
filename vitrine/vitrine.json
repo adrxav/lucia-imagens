@@ -53,6 +53,32 @@
    ]
   },
   {
+   "id": "2026-12-28-08-home-office-aconchegante",
+   "data": "2026-12-28",
+   "tema": "Home office aconchegante",
+   "titulo": "Seu home office aconchegante sem gastar muito",
+   "produtos": [
+    {
+     "nome": "Base para monitor",
+     "frase": "Eleva a tela e libera espaço na mesa.",
+     "link": "https://s.shopee.com.br/3qPnhGrkhg",
+     "img": "vitrine/img/2026-12-28-08-home-office-aconchegante-1.jpg"
+    },
+    {
+     "nome": "Kit desk pad caramelo",
+     "frase": "Kit de 4 peças em couro ecológico.",
+     "link": "https://s.shopee.com.br/5qAs5Uanul",
+     "img": "vitrine/img/2026-12-28-08-home-office-aconchegante-2.jpg"
+    },
+    {
+     "nome": "Apoio para os pés",
+     "frase": "Apoio ergonômico inclinável para os pés.",
+     "link": "https://s.shopee.com.br/8KsCLfQd5M",
+     "img": "vitrine/img/2026-12-28-08-home-office-aconchegante-3.jpg"
+    }
+   ]
+  },
+  {
    "id": "2026-12-28-07-lavanderia-organizada",
    "data": "2026-12-28",
    "tema": "Lavanderia organizada",
@@ -236,5 +262,5 @@
   }
  ],
  "grupo": "https://chat.whatsapp.com/HO1KUZ5qjjsHwrEzZMU6jN",
- "atualizado": "2026-12-28T17:01"
+ "atualizado": "2026-12-28T18:31"
 }
