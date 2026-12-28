@@ -53,6 +53,32 @@
    ]
   },
   {
+   "id": "2026-12-28-07-lavanderia-organizada",
+   "data": "2026-12-28",
+   "tema": "Lavanderia organizada",
+   "titulo": "Lavanderia organizada gastando pouco",
+   "produtos": [
+    {
+     "nome": "Cesto dobrável grande",
+     "frase": "Dobrável e com alça: roupa suja no lugar.",
+     "link": "https://s.shopee.com.br/AKdHQz3ri2",
+     "img": "vitrine/img/2026-12-28-07-lavanderia-organizada-1.jpg"
+    },
+    {
+     "nome": "Kit 3 frascos âmbar",
+     "frase": "Sabão, amaciante e alvejante em frascos de 1L.",
+     "link": "https://s.shopee.com.br/7AgFfE1Ru7",
+     "img": "vitrine/img/2026-12-28-07-lavanderia-organizada-2.jpg"
+    },
+    {
+     "nome": "Varal 3 andares",
+     "frase": "Três andares, dobrável e com rodinhas.",
+     "link": "https://s.shopee.com.br/LpvXHTmR7",
+     "img": "vitrine/img/2026-12-28-07-lavanderia-organizada-3.jpg"
+    }
+   ]
+  },
+  {
    "id": "2026-12-28-06-sala-decorada",
    "data": "2026-12-28",
    "tema": "Sala decorada",
@@ -210,5 +236,5 @@
   }
  ],
  "grupo": "https://chat.whatsapp.com/HO1KUZ5qjjsHwrEzZMU6jN",
- "atualizado": "2026-12-28T15:31"
+ "atualizado": "2026-12-28T17:01"
 }
