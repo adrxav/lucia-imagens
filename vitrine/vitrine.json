@@ -1,6 +1,32 @@
 {
  "temas": [
   {
+   "id": "2026-12-29-02-organizacao-do-banheiro",
+   "data": "2026-12-29",
+   "tema": "Organização do banheiro",
+   "titulo": "3 achadinhos pro banheiro sem bagunça",
+   "produtos": [
+    {
+     "nome": "Suporte secador",
+     "frase": "Secador e chapinha guardados na parede.",
+     "link": "https://s.shopee.com.br/40jEfXmyzn",
+     "img": "vitrine/img/2026-12-29-02-organizacao-do-banheiro-1.jpg"
+    },
+    {
+     "nome": "Organizador acrílico",
+     "frase": "Maquiagem visível e organizada em 2 gavetas.",
+     "link": "https://s.shopee.com.br/40jEfbBgj2",
+     "img": "vitrine/img/2026-12-29-02-organizacao-do-banheiro-2.jpg"
+    },
+    {
+     "nome": "Prateleira preta",
+     "frase": "Frascos fora da bancada, fixação adesiva.",
+     "link": "https://s.shopee.com.br/4VfVGZZS6M",
+     "img": "vitrine/img/2026-12-29-02-organizacao-do-banheiro-3.jpg"
+    }
+   ]
+  },
+  {
    "id": "2026-12-29-01-troque-na-cozinha",
    "data": "2026-12-29",
    "tema": "Troque na cozinha",
@@ -288,5 +314,5 @@
   }
  ],
  "grupo": "https://chat.whatsapp.com/HO1KUZ5qjjsHwrEzZMU6jN",
- "atualizado": "2026-12-29T07:02"
+ "atualizado": "2026-12-29T07:46"
 }
