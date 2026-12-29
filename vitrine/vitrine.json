@@ -1,6 +1,32 @@
 {
  "temas": [
   {
+   "id": "2026-12-29-01-troque-na-cozinha",
+   "data": "2026-12-29",
+   "tema": "Troque na cozinha",
+   "titulo": "3 achadinhos pra trocar na cozinha",
+   "produtos": [
+    {
+     "nome": "Escorredor suspenso",
+     "frase": "Escorredor suspenso sobre a pia, preto.",
+     "link": "https://s.shopee.com.br/2BHaTtVxkW",
+     "img": "vitrine/img/2026-12-29-01-troque-na-cozinha-1.jpg"
+    },
+    {
+     "nome": "Organizador de tampas",
+     "frase": "Organizador de tampas aramado com 6 divisões.",
+     "link": "https://s.shopee.com.br/1W1tglNLUr",
+     "img": "vitrine/img/2026-12-29-01-troque-na-cozinha-2.jpg"
+    },
+    {
+     "nome": "Porta-utensílios inox",
+     "frase": "Porta-utensílios giratório de inox.",
+     "link": "https://s.shopee.com.br/1LiTUVMhSp",
+     "img": "vitrine/img/2026-12-29-01-troque-na-cozinha-3.jpg"
+    }
+   ]
+  },
+  {
    "id": "2026-12-28-10-varanda-aconchegante",
    "data": "2026-12-28",
    "tema": "Varanda aconchegante",
@@ -262,5 +288,5 @@
   }
  ],
  "grupo": "https://chat.whatsapp.com/HO1KUZ5qjjsHwrEzZMU6jN",
- "atualizado": "2026-12-28T21:31"
+ "atualizado": "2026-12-29T07:02"
 }
