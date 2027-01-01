@@ -1,6 +1,32 @@
 {
  "temas": [
   {
+   "id": "2026-12-29-05-cantinho-da-leitura",
+   "data": "2026-12-29",
+   "tema": "Cantinho da leitura",
+   "titulo": "3 achadinhos pro cantinho de leitura",
+   "produtos": [
+    {
+     "nome": "Luminária tripé",
+     "frase": "Luz quente que valoriza o cantinho de leitura.",
+     "link": "https://s.shopee.com.br/gSmj46rnB",
+     "img": "vitrine/img/2026-12-29-05-cantinho-da-leitura-1.jpg"
+    },
+    {
+     "nome": "Manta xadrez vermelha",
+     "frase": "Dupla face com franjas, aconchego pro sofá.",
+     "link": "https://s.shopee.com.br/60UJ7cNPsE",
+     "img": "vitrine/img/2026-12-29-05-cantinho-da-leitura-2.jpg"
+    },
+    {
+     "nome": "Mesa lateral redonda",
+     "frase": "Tampo off white com pés em freijó retrô.",
+     "link": "https://s.shopee.com.br/4VfVIhHGB3",
+     "img": "vitrine/img/2026-12-29-05-cantinho-da-leitura-3.jpg"
+    }
+   ]
+  },
+  {
    "id": "2026-12-29-03-troque-no-quarto",
    "data": "2026-12-29",
    "tema": "Troque no quarto",
@@ -340,5 +366,5 @@
   }
  ],
  "grupo": "https://chat.whatsapp.com/HO1KUZ5qjjsHwrEzZMU6jN",
- "atualizado": "2026-12-29T08:31"
+ "atualizado": "2026-12-31T21:32"
 }
