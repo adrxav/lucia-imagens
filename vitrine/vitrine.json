@@ -1,6 +1,32 @@
 {
  "temas": [
   {
+   "id": "2026-12-30-02-organizacao-com-acrilico",
+   "data": "2026-12-30",
+   "tema": "Organização com acrílico",
+   "titulo": "3 achadinhos em acrílico pra organizar tudo",
+   "produtos": [
+    {
+     "nome": "Carrinho acrílico",
+     "frase": "4 prateleiras com rodinhas pra organizar.",
+     "link": "https://s.shopee.com.br/20yBQHHVv9",
+     "img": "vitrine/img/2026-12-30-02-organizacao-com-acrilico-1.jpg"
+    },
+    {
+     "nome": "Porta-ovos acrílico",
+     "frase": "2 gavetas empilháveis pra 32 ovos.",
+     "link": "https://s.shopee.com.br/7pvyNRjzov",
+     "img": "vitrine/img/2026-12-30-02-organizacao-com-acrilico-2.jpg"
+    },
+    {
+     "nome": "Organizadores acrílico",
+     "frase": "Kit com 10 peças modulares pra gavetas.",
+     "link": "https://s.shopee.com.br/1D73JOx8D",
+     "img": "vitrine/img/2026-12-30-02-organizacao-com-acrilico-3.jpg"
+    }
+   ]
+  },
+  {
    "id": "2026-12-30-01-troque-na-sala",
    "data": "2026-12-30",
    "tema": "Troque na sala",
@@ -392,5 +418,5 @@
   }
  ],
  "grupo": "https://chat.whatsapp.com/HO1KUZ5qjjsHwrEzZMU6jN",
- "atualizado": "2027-01-01T10:02"
+ "atualizado": "2027-01-02T12:31"
 }
